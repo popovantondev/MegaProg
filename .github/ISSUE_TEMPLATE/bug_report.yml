@@ -1,26 +1,45 @@
-name: Bug report / Fehler melden / Сообщить об ошибке
-description: Report a reproducible problem without private data.
+name: "Bug report · English"
+description: "Report a reproducible problem."
+title: "[Bug] "
 body:
+  - type: markdown
+    attributes:
+      value: "Do not include passwords, tokens, session files, private paths or personal data. Use synthetic examples and redact screenshots."
   - type: input
     id: version
     attributes:
-      label: Version / Версия
+      label: "Application version"
+      placeholder: "4.5.1"
     validations:
       required: true
   - type: input
     id: system
     attributes:
-      label: OS and hardware / Betriebssystem und Hardware / ОС и оборудование
+      label: "Operating system and hardware"
+      placeholder: "macOS · Apple Silicon"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps and result / Schritte und Ergebnis / Действия и результат
+      label: "Steps to reproduce"
     validations:
       required: true
   - type: textarea
-    id: attachments
+    id: expected
     attributes:
-      label: Safe examples / Bereinigte Beispiele / Обезличенные примеры
-      description: Remove passwords, tokens, account data, private files and personal paths before sharing.
+      label: "Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Sanitized error message or screenshot"
+    validations:
+      required: false
